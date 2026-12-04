@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+frontend/node_modules/
+backend/static/assets/
+backend/static/index.html
+backend/static/vite.svg
+*.tmp
